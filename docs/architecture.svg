@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" role="img" aria-labelledby="title desc">
+<title id="title">Архитектура MicroPKI</title><desc id="desc">Командная строка связана с центром сертификации, базой, репозиторием, OCSP, клиентом и журналом аудита.</desc>
+<rect width="900" height="360" fill="#f5f7fb"/>
+<g fill="none" stroke="#4b5d78" stroke-width="3"><path d="M170 100 H250 M410 100 H500 M660 100 H725 M330 140 V230 M580 140 V230 M170 270 H250 M410 270 H500 M660 270 H725"/></g>
+<g fill="#e2eaf7" stroke="#41658d" stroke-width="2"><rect x="25" y="65" width="145" height="70" rx="10"/><rect x="250" y="65" width="160" height="70" rx="10"/><rect x="500" y="65" width="160" height="70" rx="10"/><rect x="725" y="65" width="145" height="70" rx="10"/><rect x="25" y="235" width="145" height="70" rx="10"/><rect x="250" y="235" width="160" height="70" rx="10"/><rect x="500" y="235" width="160" height="70" rx="10"/><rect x="725" y="235" width="145" height="70" rx="10"/></g>
+<g font-family="Arial,sans-serif" font-size="17" text-anchor="middle" fill="#20334b"><text x="97" y="106">CLI micropki</text><text x="330" y="96">Центры</text><text x="330" y="119">сертификации</text><text x="580" y="106">SQLite</text><text x="797" y="96">Репозиторий</text><text x="797" y="119">HTTP / CRL</text><text x="97" y="276">Клиент</text><text x="330" y="266">Проверка</text><text x="330" y="289">цепочки</text><text x="580" y="276">OCSP</text><text x="797" y="266">Аудит</text><text x="797" y="289">и CT</text></g>
+</svg>
